@@ -1,0 +1,266 @@
+{
+  "communities": {
+    "0": [
+      "eslint_config",
+      "eslint_config_eslintconfig",
+      "package",
+      "package_devdependencies",
+      "package_devdependencies_eslint",
+      "package_devdependencies_eslint_config_next",
+      "package_devdependencies_tailwindcss",
+      "package_devdependencies_tailwindcss_turbopack",
+      "package_devdependencies_types_node",
+      "package_devdependencies_types_react",
+      "package_devdependencies_types_react_dom",
+      "package_devdependencies_typescript",
+      "package_name",
+      "package_private",
+      "package_scripts",
+      "package_scripts_build",
+      "package_scripts_dev",
+      "package_scripts_lint",
+      "package_scripts_start",
+      "package_version",
+      "ref_eslint",
+      "ref_eslint_config_next",
+      "ref_tailwindcss",
+      "ref_tailwindcss_turbopack",
+      "ref_types_node",
+      "ref_types_react",
+      "ref_types_react_dom",
+      "ref_typescript"
+    ],
+    "1": [
+      "next_config",
+      "next_config_nextconfig",
+      "ref_next",
+      "src_app_api_auth_login_route",
+      "src_app_api_auth_login_route_post",
+      "src_app_api_auth_logout_route",
+      "src_app_api_auth_logout_route_post",
+      "src_app_api_auth_me_route",
+      "src_app_api_auth_me_route_get",
+      "src_app_api_auth_signup_route",
+      "src_app_api_auth_signup_route_post",
+      "src_app_api_users_id_route",
+      "src_app_api_users_id_route_delete",
+      "src_app_api_users_route",
+      "src_app_api_users_route_get",
+      "src_lib_auth",
+      "src_lib_auth_createsessiontoken",
+      "src_lib_auth_getcurrentuser",
+      "src_lib_auth_getsessioncookieoptions",
+      "src_lib_auth_getsessionsecret",
+      "src_lib_auth_hashpassword",
+      "src_lib_auth_session_cookie_name",
+      "src_lib_auth_verifypassword",
+      "src_lib_auth_verifysessiontoken",
+      "src_lib_userstore_finduserbyemail",
+      "src_lib_userstore_listusers",
+      "src_lib_userstore_topublicuser"
+    ],
+    "2": [
+      "package_dependencies_lucide_react",
+      "ref_lucide_react",
+      "ref_react",
+      "src_app_page",
+      "src_app_page_authsessiongate",
+      "src_app_page_homepage",
+      "src_components_authcard",
+      "src_components_authcard_authcard",
+      "src_components_authcard_authcard_handlesubmit",
+      "src_components_authcard_authcard_switchmode",
+      "src_components_authcard_authcardprops",
+      "src_components_authportal",
+      "src_components_authportal_authportal",
+      "src_components_authportal_authportalprops",
+      "src_components_dashboard",
+      "src_components_dashboard_dashboard",
+      "src_components_dashboard_dashboard_handledeleteuser",
+      "src_components_dashboard_dashboard_handlelogout",
+      "src_components_dashboard_dashboard_loadusers",
+      "src_components_dashboard_dashboardprops",
+      "src_lib_types",
+      "src_lib_types_authmode",
+      "src_lib_types_publicuser",
+      "src_lib_types_storeduser"
+    ],
+    "3": [
+      "tsconfig",
+      "tsconfig_compileroptions",
+      "tsconfig_compileroptions_allowjs",
+      "tsconfig_compileroptions_esmoduleinterop",
+      "tsconfig_compileroptions_incremental",
+      "tsconfig_compileroptions_isolatedmodules",
+      "tsconfig_compileroptions_jsx",
+      "tsconfig_compileroptions_lib",
+      "tsconfig_compileroptions_module",
+      "tsconfig_compileroptions_moduleresolution",
+      "tsconfig_compileroptions_noemit",
+      "tsconfig_compileroptions_paths",
+      "tsconfig_compileroptions_plugins",
+      "tsconfig_compileroptions_resolvejsonmodule",
+      "tsconfig_compileroptions_skiplibcheck",
+      "tsconfig_compileroptions_strict",
+      "tsconfig_compileroptions_target",
+      "tsconfig_exclude",
+      "tsconfig_include"
+    ],
+    "4": [
+      "ref_node_crypto",
+      "ref_node_fs",
+      "ref_node_path",
+      "src_app_api_auth_reset_password_route",
+      "src_app_api_auth_reset_password_route_post",
+      "src_lib_userstore",
+      "src_lib_userstore_createuser",
+      "src_lib_userstore_data_dir",
+      "src_lib_userstore_deleteuserbyid",
+      "src_lib_userstore_ensureusersfile",
+      "src_lib_userstore_finduserbyid",
+      "src_lib_userstore_normalizeemail",
+      "src_lib_userstore_readusersraw",
+      "src_lib_userstore_serializewrite",
+      "src_lib_userstore_updateuserpassword",
+      "src_lib_userstore_users_file",
+      "src_lib_userstore_writequeue",
+      "src_lib_userstore_writeusersatomic"
+    ],
+    "5": [
+      "package_dependencies",
+      "package_dependencies_next",
+      "package_dependencies_react",
+      "package_dependencies_react_dom",
+      "ref_react_dom"
+    ],
+    "6": [
+      "src_app_globals",
+      "src_app_layout",
+      "src_app_layout_inter",
+      "src_app_layout_metadata",
+      "src_app_layout_rootlayout"
+    ]
+  },
+  "cohesion": {
+    "0": 0.09523809523809523,
+    "1": 0.1908831908831909,
+    "2": 0.15579710144927536,
+    "3": 0.10526315789473684,
+    "4": 0.21568627450980393,
+    "5": 0.4,
+    "6": 0.4
+  },
+  "gods": [
+    {
+      "id": "tsconfig_compileroptions",
+      "label": "compilerOptions",
+      "degree": 16
+    },
+    {
+      "id": "ref_next",
+      "label": "next",
+      "degree": 12
+    },
+    {
+      "id": "src_lib_auth_getcurrentuser",
+      "label": "getCurrentUser()",
+      "degree": 12
+    },
+    {
+      "id": "src_lib_auth_getsessioncookieoptions",
+      "label": "getSessionCookieOptions()",
+      "degree": 9
+    },
+    {
+      "id": "src_lib_types_publicuser",
+      "label": "PublicUser",
+      "degree": 9
+    },
+    {
+      "id": "src_lib_userstore_readusersraw",
+      "label": "readUsersRaw()",
+      "degree": 8
+    },
+    {
+      "id": "src_lib_userstore_createuser",
+      "label": "createUser()",
+      "degree": 8
+    },
+    {
+      "id": "src_lib_userstore_topublicuser",
+      "label": "toPublicUser()",
+      "degree": 7
+    },
+    {
+      "id": "src_lib_userstore_updateuserpassword",
+      "label": "updateUserPassword()",
+      "degree": 7
+    },
+    {
+      "id": "ref_react",
+      "label": "react",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "POST()",
+      "target": "getSessionCookieOptions()",
+      "source_files": [
+        "src/app/api/auth/logout/route.ts",
+        "src/lib/auth.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "peripheral node `POST()` unexpectedly reaches hub `getSessionCookieOptions()`"
+    },
+    {
+      "source": "GET()",
+      "target": "getCurrentUser()",
+      "source_files": [
+        "src/app/api/auth/me/route.ts",
+        "src/lib/auth.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "peripheral node `GET()` unexpectedly reaches hub `getCurrentUser()`"
+    },
+    {
+      "source": "POST()",
+      "target": "hashPassword()",
+      "source_files": [
+        "src/app/api/auth/reset-password/route.ts",
+        "src/lib/auth.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "POST()",
+      "target": "createUser()",
+      "source_files": [
+        "src/app/api/auth/signup/route.ts",
+        "src/lib/userStore.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    },
+    {
+      "source": "DELETE()",
+      "target": "deleteUserById()",
+      "source_files": [
+        "src/app/api/users/[id]/route.ts",
+        "src/lib/userStore.ts"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "why": "bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}

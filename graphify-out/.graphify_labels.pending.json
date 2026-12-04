@@ -1,0 +1,9 @@
+{
+  "0": "package.json",
+  "1": "auth.ts",
+  "2": "AuthPortal.tsx",
+  "3": "compilerOptions",
+  "4": "userStore.ts",
+  "5": "dependencies",
+  "6": "layout.tsx"
+}
