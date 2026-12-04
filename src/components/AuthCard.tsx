@@ -346,7 +346,7 @@ export function AuthCard({ onAuthenticated }: AuthCardProps) {
               <img
                 src="/assets/icon-login-arrow.svg"
                 alt=""
-                className="h-[19px] w-[19px]"
+                className="h-[14px] w-[21px]"
               />
               <span>
                 {loading
